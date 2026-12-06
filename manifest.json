@@ -1,0 +1,27 @@
+{
+  "slug": "mercadolivre-full-margin-tax-audit-engine",
+  "name": "MercadoLivre Full Margin & Tax Audit Engine",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Seller FinOps & Net Margin Guard",
+  "pitch_summary": "Automates precise net margin calculations by reconciling Mercado Livre Classic (11%) vs Premium (19%) fees, fixed tariffs under R$79, Mercado Envios Full/Flex freight deductions, and tax obligations to eliminate hidden losses and protect cash flow.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "calculate_true_net_margin",
+    "audit_mercado_envios_freight_deductions",
+    "reconcile_payout_tax_compliance"
+  ],
+  "sample_payload": {
+    "item_id": "MLB123456789",
+    "listing_type": "gold_pro",
+    "sale_price": 149.9,
+    "shipping_mode": "fulfillment",
+    "tax_regime": "simples_nacional",
+    "simulate_reprice": true
+  },
+  "scopes": [
+    "offline_access",
+    "read",
+    "write"
+  ],
+  "payment_url": "https://buy.stripe.com/6oUdRb2VP09IaWoeMz9N23r"
+}
